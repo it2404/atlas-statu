@@ -1,0 +1,22 @@
+main {
+    background-color: #d5a4a4;
+    border-radius: 8px;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+
+
+
+
+.card-title {
+    height: 3rem;
+    overflow: hidden;
+}
+
+.card-img-top {
+    height: 180px;
+    width: 100%;
+    object-fit: contain;
+    background-color: #90777745;
+}
